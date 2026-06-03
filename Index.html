@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Background Slider</title>
+    
+    <!-- Link to your main stylesheet --> 
+    <link rel="stylesheet" href="style.css">
+
+    <!-- ADDED: Favicon Link -->
+    <!-- Point this to your logo or favicon file (e.g., images/logo.jpeg, favicon.ico, or logo.png) -->
+    <link rel="icon" type="image/jpeg" href="images/logo.jpeg">
+</head>
+<body>
+
+    <!-- Header structural container -->
+    <header class="site-header">
+        <div class="logo-container">
+            <img src="images/logo.jpeg" alt="My Logo" class="logo">
+        </div>
+
+        <!-- Corrected: Text is now centered relative to the whole header row -->
+        <h1 class="header-title">Business Name</h1>
+        
+        <!-- Invisible right-side counterweight to balance out the left logo box -->
+        <div class="header-spacer"></div>
+    </header>
+
+    <!-- Fullscreen Slider Background -->
+    <div id="bg-slider"></div>
+
+    <!-- Main Content Area -->
+    <main class="content-wrapper">
+        <div class="content-box">
+            <h1>Coming Soon...</h1>
+            <h1 id="demo">Behind these doors, magic is happening.</h1>
+        </div>
+    </main>
+
+    <!-- 'defer' ensures JS executes only after HTML loads -->
+    <script src="script.js" defer></script>
+</body>
+</html>
